@@ -3,7 +3,7 @@ import java.sql.DriverManager;
 import java.sql.SQLException;
 
 public class ConexionBD {
-
+//comentario
 	private final String USER = "root";
 	private final String PWD = "root";
 	private final String URL = "jdbc:mysql://localhost:3306/tienda";
